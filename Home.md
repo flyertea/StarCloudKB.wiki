@@ -23,4 +23,4 @@ To revolutionize the way enterprises manage and utilize knowledge by providing a
 # Getting Started
 Experience the power of StarCloudKB and transform your enterprise into a knowledge powerhouse.
 # Acknowledgment
-Special thanks to [Maxkb](https://github.com/1Panel-dev/MaxKB) which is the source of StarCloudKB a reality. Their expertise and dedication have significantly enriched the development of this powerful knowledge base system.
+Special thanks to [Maxkb](https://github.com/1Panel-dev/MaxKB) which is the original source of StarCloudKB. Their expertise and dedication have significantly enriched the development of this powerful knowledge base system.
