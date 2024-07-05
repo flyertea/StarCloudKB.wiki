@@ -1,7 +1,7 @@
 # Introduction
-StarCloudKB is an open-source knowledge base Q&A system powered by Large Language Models (LLMs), designed to be the ultimate brain for enterprises.
+* StarCloudKB is an open-source knowledge base Q&A system powered by Large Language Models (LLMs), designed to be the ultimate brain for enterprises.
 
-With StarCloudKB, you can enjoy a plug-and-play experience by directly uploading documents or automatically crawling online content. The system supports automatic text splitting, vectorization, Retrieval-Augmented Generation (RAG), and provides an excellent intelligent Q&A interaction experience.
+* With StarCloudKB, you can enjoy a plug-and-play experience by directly uploading documents or automatically crawling online content. The system supports automatic text splitting, vectorization, Retrieval-Augmented Generation (RAG), and provides an excellent intelligent Q&A interaction experience.
 
 # Slogan
 "Empower Your Enterprise with the Ultimate Brain"
@@ -22,3 +22,5 @@ To revolutionize the way enterprises manage and utilize knowledge by providing a
 * Seamless Integration: Enables zero-code rapid embedding into third-party business systems, enhancing existing systems with intelligent Q&A capabilities and improving user satisfaction.
 # Getting Started
 Experience the power of StarCloudKB and transform your enterprise into a knowledge powerhouse.
+**Acknowledgment**
+Special thanks to [Maxkb](https://github.com/1Panel-dev/MaxKB) which is the source of StarCloudKB a reality. Their expertise and dedication have significantly enriched the development of this powerful knowledge base system.
